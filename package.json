@@ -1,0 +1,30 @@
+{
+  "name": "vue-no-screen-capture",
+  "version": "1.0.0",
+  "description": "Vue 3 plugin to watermark and blur sensitive content to reduce screen recording leaks.",
+  "main": "dist/vue-no-screen-capture.cjs.js",
+  "module": "dist/vue-no-screen-capture.esm.js",
+  "files": ["dist"],
+  "scripts": {
+    "build": "vite build"
+  },
+  "keywords": [
+    "vue3",
+    "plugin",
+    "screen",
+    "recording",
+    "security",
+    "watermark",
+    "blur",
+    "privacy"
+  ],
+  "author": "Elsayed Shabaan Torky",
+  "license": "MIT",
+  "peerDependencies": {
+    "vue": "^3.0.0"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0",
+    "@vitejs/plugin-vue": "^5.0.0"
+  }
+}
